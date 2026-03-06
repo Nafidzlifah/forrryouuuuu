@@ -1,5 +1,5 @@
 const CONFIG = {
-    mainQuestion: "Will you be my GrilFriend?",
+    mainQuestion: "For Someone Special?",
     subQuestion: "Please say yes ",
     yesButton: "YES",
     noButton: "NO",
